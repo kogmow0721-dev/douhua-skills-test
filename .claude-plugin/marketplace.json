@@ -1,0 +1,12 @@
+{
+  "name": "douhua-skills",
+  "owner": { "name": "午後豆花" },
+  "metadata": { "description": "午後豆花各分店共用的 AI 技能包" },
+  "plugins": [
+    {
+      "name": "douhua-shop",
+      "source": "./",
+      "description": "回 Google 評論、整理叫貨單"
+    }
+  ]
+}
